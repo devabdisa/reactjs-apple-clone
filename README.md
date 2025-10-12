@@ -5,7 +5,7 @@ This is a simple Apple website clone built with **React.js** and **Vite** to pra
 ---
 
 ## 🚀 Live 
-👉 [View here](https://app-clone-dev-abdisa.netlify.app/)
+👉 [View here](https://project2025-dev-abdisa.netlify.app/)
 
 ---
 
